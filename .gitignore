@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager & Xcode
+.build/
+.swiftpm/
+Package.resolved
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# Build outputs (compiled .app bundle)
+dist/
+
+# Local runtime data & reports (never commit)
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.lock
+*.csv
